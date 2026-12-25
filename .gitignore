@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/.secret
+data/backups/
+uploads/*
+!uploads/.gitkeep
+.env
+*.log
+.DS_Store
